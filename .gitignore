@@ -1,0 +1,26 @@
+# veri ve kişisel kayıtlar
+/data/
+records/
+*.parquet
+.env
+.env.*
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# experiments/trials.csv repoda kalır (K-09)
+experiments/*
+!experiments/trials.csv
+!experiments/demo_trials.csv
+!experiments/holdout_unlocks.csv
+*.part
+*.tmp
+*.pem
+*.key
